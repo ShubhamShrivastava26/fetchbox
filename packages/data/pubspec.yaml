@@ -1,0 +1,28 @@
+name: data
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.7.0
+  flutter: ^3.29.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core_model:
+    path: ../core_model
+  core_engine:
+    path: ../core_engine
+  dio: ^5.11.1
+  drift: ^2.29.0
+  sqlite3_flutter_libs: ^0.5.42
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  crypto: ^3.0.8
+  flutter_secure_storage: ^10.3.4
+  shared_preferences: ^2.5.3
+dev_dependencies:
+  drift_dev: ^2.29.0
+  build_runner: ^2.7.1
+  flutter_test:
+    sdk: flutter

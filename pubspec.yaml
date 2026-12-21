@@ -1,19 +1,40 @@
 name: fetchbox
-description: "A new Flutter project."
+description: "Build, read and watch API requests on your phone. Light, offline, no account."
 publish_to: 'none'
-version: 0.1.0
+version: 1.0.0+1
 
 environment:
-  sdk: ^3.7.2
+  sdk: ^3.7.0
+  flutter: ^3.29.0
+
+workspace:
+  - packages/core_model
+  - packages/core_engine
+  - packages/core_json
+  - packages/data
 
 dependencies:
   flutter:
     sdk: flutter
+  core_model:
+    path: packages/core_model
+  core_engine:
+    path: packages/core_engine
+  core_json:
+    path: packages/core_json
+  data:
+    path: packages/data
+  flutter_bloc: ^9.1.2
+  bloc: ^9.2.2
+  bloc_concurrency: ^0.3.1
+  equatable: ^3.0.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^5.0.0
+  bloc_test: ^10.0.1
+  drift: ^2.29.0
+  very_good_analysis: ^8.0.0
 
 flutter:
   uses-material-design: true
