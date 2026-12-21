@@ -13,7 +13,18 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>fetchbox</string>
+	<string>Fetchbox</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<!-- Fetchbox is a developer HTTP client: users send requests to URLs they type,
+		     including plain-HTTP local and staging servers. -->
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Fetchbox sends the requests you build to servers on your local network, such as a development machine.</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
